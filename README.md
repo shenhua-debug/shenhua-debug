@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm shenhua-debug
 
-<!--
-**shenhua-debug/shenhua-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an open-source contributor focused on practical bug fixes, documentation improvements, automation, and small product improvements.
 
-Here are some ideas to get you started:
+## What I can help with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Fixing small bugs and edge cases
+- Improving documentation and examples
+- Adding tests for existing behavior
+- Cleaning up developer tooling and automation
+- Working on GitHub issue bounties and maintainer-friendly pull requests
+
+## Current focus
+
+I'm building a public contribution history through small, useful pull requests in open-source projects.
+
+## Contact
+
+Open an issue or mention me on GitHub if you have a clear task, bug, or bounty that needs a focused contribution.
